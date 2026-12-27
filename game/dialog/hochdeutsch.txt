@@ -1,0 +1,171 @@
+# Hochdeutsch. Eine Zeile = ein Spruch. Zeilen mit # werden ignoriert.
+# In den Abschnitten [antwort.…] steht links dein Satz und rechts vom => die Reaktion.
+# {ort} und {strasse} werden im Spiel ersetzt. Höchstens 90 Zeichen pro Satz.
+
+[passant.vorbei]
+Glotz nicht so, ich bin kein Schaufenster.
+Lauf weiter, hier gibt's nichts umsonst.
+Schicke Jacke. Hatte die Baustelle Ausverkauf?
+Na super, noch einer, der den Gehweg gemietet hat.
+Ich hatte gute Laune. Dann kamst du.
+Wenn du Kleingeld willst: Ich war gerade in Basel essen. Ist keins mehr da.
+Ganz {ort} ist frei, und du läufst ausgerechnet hier.
+Kennen wir uns? Nein? Dann lassen wir das auch so.
+Du läufst, als hättest du Vorfahrt.
+Bleib locker, ich ignorier dich auch.
+Was grinst du? Hast du einen Parkplatz gefunden?
+
+[passant.im_weg]
+Bist du ein Poller oder kann man dich verschieben?
+Noch näher und du zahlst Miete.
+Das ist mein Gehweg. Deiner ist da drüben.
+Abstand! Ich hab Knoblauch gegessen, das ist zu deinem Schutz.
+Willst du tanzen oder gehst du zur Seite?
+Stehst du hier, weil dir zu Hause keiner zuhört?
+Vor dem Supermarkt hat's Platz. Stell dich zu den Einkaufswagen.
+Mach mal Platz, du Verkehrsinsel.
+
+[passant.erschreckt]
+Sag mal, hast du den Führerschein im Kaugummiautomaten gezogen?
+Bremse ist das Pedal in der Mitte, du Pfeife!
+Fahr doch gleich durchs Wohnzimmer!
+Das ist ein Gehweg und keine Rennstrecke, du Bleifuß!
+Mit der Karre? Du traust dich was!
+Den Lack kannst du behalten, ich brauch nur meine Beine!
+Mein Fahrlehrer war auch schlecht. Aber der hat vorher gehupt!
+Hey! Ich hab die Schuhe erst seit gestern!
+
+[passant.umgefahren]
+Ich zeig dich an! Sobald ich weiß, wo oben ist.
+Super. Jetzt ist der Joghurt überall.
+Ich steh jetzt auf, und dann reden wir über Schmerzensgeld.
+War das Absicht oder kannst du's einfach nicht?
+Du hast eine Delle. Gern geschehen.
+Zehn Meter Flug, und nicht mal ein Getränk dabei!
+Ich hoffe, dein TÜV ist genauso abgelaufen wie meine Geduld.
+Nächstes Mal nehm ich die Tram. Die klingelt wenigstens!
+
+[fahrer.blockiert]
+Fahr zu! Grüner wird's nicht!
+Parkst du oder gibst du auf?
+Ich hab Feierabend, du Schlafmütze! Beweg dich!
+Das ist die {strasse} und kein Campingplatz!
+Weg da! Meine Tiefkühlpizza taut!
+Brauchst du Starthilfe oder eine Einladung?
+Hinter mir ist schon Stau bis Freiburg!
+Stehst du da als Denkmal? Dann fehlt der Sockel!
+Runter von der Straße, du Bremsklotz!
+
+[fahrer.unfall]
+Mein Kombi! Der war fast abbezahlt!
+Du hast das ganze Auto übersehen. Das GANZE Auto!
+Super Einparkhilfe, du Rammbock!
+Das zahlt keine Versicherung, das ist Kunst!
+Ich hatte eine Torte auf dem Rücksitz! Hatte!
+Bei dir ist der Bremsweg wohl nur ein Vorschlag!
+Halt an! Ich will ein Foto von deinem Gesicht für die Werkstatt!
+Schönen Dank auch. Die Beule passt gar nicht zur Farbe.
+
+[antwort.freundlich]
+Tut mir leid, war mein Fehler. => Schon vergessen. Schön, dass es jemand sagt.
+Alles gut bei Ihnen? => Ja, danke! Das fragt sonst nur mein Zahnarzt.
+Schönen Tag noch! => Danke, dir auch! Jetzt ist er schon besser.
+Schöne Jacke haben Sie da. => Oh! Die trage ich seit 2009 für genau diesen Moment.
+Kann ich Sie auf einen Kaffee einladen? => Sehr gern. Und ich bring den Kuchen mit.
+In {ort} sind die Leute ja richtig nett. => Danke! Wir üben auch jeden Tag.
+
+[antwort.frech]
+Mit der Laune sollten Sie Eintritt verlangen. => Für dich doppelt. Mit Frechheitszuschlag.
+Ich wär ja pünktlich weg, aber Sie reden noch. => Und du stehst noch. Merkst du was?
+Üben Sie das vor dem Spiegel? => Der Spiegel hat wenigstens Manieren.
+Wurden Sie heute schon umarmt? => Versuch's, und du hast eine Tüte Lauch im Gesicht.
+Atmen Sie mal durch, das ist gratis. => In {ort} ist gar nichts gratis.
+Ich notier's unter »egal«. => Leg's zu deinem Führerschein.
+
+[antwort.grob]
+Halt den Rand, du Nörgelpilz! => Nörgelpilz? Ich wachse hier seit dreißig Jahren!
+Verzieh dich, du Miesepeter! => Ich wohne hier. Verzieh du dich, du Falschparker!
+Red mit deiner Einkaufstüte! => Die hat mehr Inhalt als du!
+Geh jemand anderem auf den Keks! => Du bist der ganze Keks, Mann!
+Schnauze, du Hupe! => Hupe? Dann hör gut zu: TRÖÖÖT!
+Mach die Klappe zu, es zieht! => Dann stell dich nicht in den Durchzug, du Lappen!
+
+[schluss]
+So, das reicht. Ich hab noch ein Leben.
+Mit dir verplemper ich keine Minute mehr.
+Weißt du was? Du hast gewonnen. Preis gibt's keinen.
+Ich geh jetzt, bevor ich dich noch mag.
+
+[fahrer.klau]
+Mein Auto! Da war noch der Einkauf drin!
+Der Tank ist leer. Ich wünsche viel Freude.
+Hilfe! Also, falls jemand Zeit hat.
+Das ist geleast! Das wird für uns beide teuer!
+Nimm es ruhig, der TÜV ist morgen.
+Und wie komme ich jetzt nach Lörrach?
+Die Sitzheizung ist kaputt! Selber schuld!
+
+[passant.schlag]
+He! Das gibt Ärger!
+Aua! Na warte!
+Du willst boxen? Gern. Ich hatte eh schlechte Laune.
+Sag mal, geht's noch?!
+Das hab ich im Yogakurs aber anders gelernt!
+
+[passant.ko]
+Mir ist schwindlig. Und zwar doppelt.
+Gut, Punkt für dich.
+Ich hab Sterne gesehen. Zwei davon waren hübsch.
+Das erzähl ich meinem Physiotherapeuten.
+
+[passant.sieg]
+Und jetzt kühl dir die Nase.
+Zehn Jahre Rückenschule zahlen sich aus.
+Liegen bleiben. Ist besser für uns beide.
+Nächstes Mal bringst du Handschuhe mit.
+
+[antwort.normal]
+Wie komme ich zum Bahnhof? => Immer den Gleisen nach. Klappt meistens.
+Wissen Sie, wie spät es ist? => Kurz vor Feierabend. Wie immer.
+Ist hier immer so viel los? => Nur, wenn die Sonne scheint. Oder wenn nicht.
+Wohnen Sie hier? => Ja, gleich ums Eck. Seit Ewigkeiten.
+Wo kann man hier parken? => Da vorne. Mit Parkscheibe, sonst wird's teuer.
+Gibt's in der Nähe was zu essen? => Klar. Einfach der Nase nach.
+
+[kompliment]
+Weißt du was? Du hast ein richtig gutes Herz.
+So nette Leute trifft man selten. Bleib so!
+Du siehst übrigens blendend aus heute.
+Du hast mir den Tag gerettet. Ehrlich.
+Mit dir würde ich sogar im Stau stehen.
+
+[wut.1]
+Na, na. Pass auf deinen Ton auf.
+Wie bitte? Das hab ich wohl falsch gehört.
+Oha. Hat da wer schlecht geschlafen?
+Freundlich geht anders, mein Lieber.
+
+[wut.2]
+Noch so ein Spruch, und es knallt!
+Dein Mundwerk hat wohl keine Bremse, du Pappnase!
+Ich zähl jetzt bis drei. Zwei hatten wir schon!
+Du Großmaul! Mir steigt langsam der Dampf auf!
+
+[wut.3]
+Jetzt reicht's! Fäuste hoch, du Knalltüte!
+So! Jacke aus! Das klären wir hier und jetzt!
+Das war einer zu viel! Komm her, du Würstchen!
+Schluss mit Reden! Jetzt gibt's was auf die Mütze!
+
+[passant.hallo]
+Ja bitte? Kann ich helfen?
+Hallo! Was gibt's?
+Oh, hallo. Meinst du mich?
+Tag! Schönes Wetter, oder?
+Ja? Aber nur kurz, ich muss weiter.
+
+[abschied]
+Also dann, mach's gut!
+Ich muss los. Tschüss!
+Schönen Tag noch.
+So, ich geh mal weiter.

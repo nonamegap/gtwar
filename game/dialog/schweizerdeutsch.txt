@@ -1,0 +1,168 @@
+# Schweizerdeutsch, nah am Baseldeutsch.
+# Eine Zeile = ein Spruch. In [antwort.…] steht links dein Satz, rechts vom => die Reaktion.
+# {ort} und {strasse} werden im Spiel ersetzt. Höchstens 90 Zeichen pro Satz.
+
+[passant.vorbei]
+Isch öppis? Nei? Denn isch jo guet.
+Lueg nid so, das koschtet do zwanzig Franke.
+Hesch di verloffe oder isch das dr Stil?
+Jä, grüezi. Und jetz tschüss.
+E so ne Jagge treit bi uns nur d Müllabfuhr. Und dere stoht si.
+I ha Pause. Vo de Lüt. Au vo dir.
+Du laufsch, wie wenn s Drämmli scho weg wär.
+Nid jetz. I zell grad, was mi Kaffi koschtet het.
+Bi uns seit me Exgüsi, bevor me so umelauft.
+Wenn d dr Rhy suechsch: Dört vorne, und denn gradus.
+
+[passant.im_weg]
+Exgüsi! Das heisst: Weg do!
+Stohsch du do, oder wirsch du do usgstellt?
+Do dure goht me, do stoht me nid!
+Bitz Abstand, mir sin nid im Drämmli!
+Du bruchsch meh Platz as dr ganz Barfi!
+Gang uf d Site, i ha e Cervelat in dr Hand und kei Geduld.
+Hesch e Bewilligung zum do Umestoh?
+Achtung, jetz wird's eng. Und zwar für di.
+
+[passant.erschreckt]
+Goht's eigentlich no?! Das isch e Trottoir!
+Gopf! Hesch s Billet in dr Tombola gwunne?
+Bi uns koschtet das e Monetslohn, du Raser!
+Brems, du Gaspedal-Streichler!
+I ha fascht mis Weggli verschluckt!
+Mit dere Chischte gohsch besser direkt in d Verschrottig!
+Jesses! Am Zebrastreife halte het dir au niemer erklärt!
+Fahr Velo, denn triffsch wenigstens nüt!
+
+[passant.umgefahren]
+Aua! Das git e Azeig, e Brief und e zweite Brief!
+Mis Birchermüesli! Alles uf em Asphalt!
+I lig do, und du hesch nid emol blinkt!
+Das zahlsch. In Franke. Und in bar.
+Guet, bini versicheret. Vierfach.
+Jetz hani s Drämmli verpasst wäge dir!
+Mini Uhr lauft no. Im Gegesatz zu mir.
+So öppis isch bi uns nur am Morgestraich erlaubt!
+
+[fahrer.blockiert]
+Hallo?! Isch do öpper dehei?
+Fahr emol, du Schnarchzapfe!
+I ha ne Termin! Sit fünf Minute!
+Das isch d {strasse} und nid dini Stube!
+Jede Minute koschtet mi do es Vermöge!
+Söll i dir e Stuehl bringe?
+Mach dr Wäg frei, i ha Glacé im Kofferruum!
+Sogar s Fähri isch schneller, und das het kei Motor!
+
+[fahrer.unfall]
+Mis Auto! Das isch frisch vorgfüehrt gsi!
+Bravo. Jetz fülle mir zämme es Formular us. Mit Durchschlag.
+Hesch du e Ahnig, was do e Garagischt koschtet?!
+Du hesch e ganzi Stross gha! E ganzi!
+Das het gschäpperet wie d Guggemusig!
+Gopfertori, mi Stossstange!
+I ruef jetz d Versicherig aa. Und denn no eini.
+Das isch kei Parklücke gsi, das bin ich gsi!
+
+[antwort.freundlich]
+Exgüsi, das isch mi Fähler gsi. => Scho vergässe! Merci, dass de's saisch.
+Isch alles in Ordnig? => Jo, merci! Das isch lieb, dass de frogsch.
+E schöne Daag no! => Merci, glychfalls! Jetz isch er scho schöner.
+Sie hän e schöni Jagge a. => Oh, merci! Die isch us em Usverkauf.
+Dörf i Ihne e Kaffi zahle? => Gärn! Und i bring s Gipfeli mit.
+Do isch's aber gmüetlig bi euch. => Gäll? Mir gäbe is au Müeh.
+
+[antwort.frech]
+Git's das au in fründlig? => Das koschtet extra.
+Sin Sie vom Verkehrsbüro? => Nei, denn gieng's no länger.
+Schnuufe Sie emol dure. => I schnuuf scho. Vor Wuet.
+I ha dänkt, do sig's gmüetlig. => Isch es au. Du bisch halt no do.
+Mit däm Gsicht kunnt me nid emol an d Fasnacht. => S isch wenigstens echt, im Gegesatz zu dim Charme.
+Bruche Sie für das e Formular? => Jo. Und du stohsch am falsche Schalter.
+
+[antwort.grob]
+Halt d Schnuure, du Bünzli! => Bünzli mit Stolz! Und jetz isch Nachtrueh!
+Fahr ab, du Schnuuri! => Fahr du ab, und zwar mit em Zug!
+Gang go s Altpapier bündle! => Han i scho. Du bisch vergässe gange!
+Blos mr in d Schueh! => Mit dene Schueh? Die träge sich jo sälber furt!
+Verzieh di, du Fondue ohni Käs! => Ohni Käs?! Jetz isch's persönlig!
+Du nervsch wie ne Parkbuess! => Und du bisch au so überflüssig!
+
+[schluss]
+So, fertig. I ha no anders z tue.
+I gang jetz. S Drämmli wartet nid.
+Mit dir isch's wie im Stau: Es goht nüt.
+Adie. Und zwar rächt lang.
+
+[fahrer.klau]
+Hallo?! Das isch mis Auto!
+Das isch gleaset, du Löli!
+Dr Tank isch läär. Viel Spass.
+Spinnsch eigentlich? Do isch no dr Iikauf drinne!
+Und wie kumm i jetz uf Basel?
+Ha grad erscht d Vignette gklebt!
+
+[passant.schlag]
+He! Das git Ärger!
+Aua! Wart nume!
+Boxe wottsch? Chasch ha!
+Goht's no?! Jetz längt's!
+Das isch jetz aber nid neutral gsi!
+
+[passant.ko]
+Mir isch ganz sturm.
+Guet, dä Punkt goht a di.
+I ha Stärnli gseh. Und e Drämmli.
+Das zahlt d Chrankekasse nie.
+
+[passant.sieg]
+So. Jetz gisch Rueh.
+Mir sin neutral, aber nid wehrlos.
+Blyb lige, i hol der es Rivella.
+Merci, das het guet to.
+
+[antwort.normal]
+Wo goht's do zum Bahnhof? => Mit em Drämmli, das fahrt grad drvor.
+Wie spot isch's? => Pünktlig. Wie immer bi uns.
+Isch do immer so viel los? => Nur wärktigs. Und am Wuchenänd.
+Wohne Sie do? => Jo, grad um d Egge.
+Wo darf me do parkiere? => Uf em blaue Fäld, mit Parkschybe.
+Git's do öbbis z ässe? => Jo, dört vorne. Isch aber nid billig.
+
+[kompliment]
+Weisch was? Du bisch e richtig e liebe Mensch.
+So nätti Lüt trifft me sälte. Blyb so!
+Du gsehsch hüt aber guet us!
+Du hesch mir dr Daag grettet, ehrlig.
+Mit dir wurd i sogar mi Schoggi teile.
+
+[wut.1]
+Hoppla. Pass uf di Ton uf, gäll.
+Wie bitte? Do han i mi verhört, oder?
+Oha. Het do öpper schlächt gschloofe?
+Das goht au e bitz aaständiger, du.
+
+[wut.2]
+No ei so ne Spruch, und es chlöpft!
+Di Schnuure het wohl kei Brämsi, du Löli!
+I zell jetz uf drei. Zwei hämmer scho!
+Du Grossmuul! Jetz isch d Neutralität bald verby!
+
+[wut.3]
+Jetz längt's! Füscht ufe, du Tschumpel!
+So! Jagge ab! Das mache mir do und jetz us!
+Das isch eine z viel gsi! Kumm nume do ane!
+Fertig diskutiert! Jetz git's eini uf d Kappe!
+
+[passant.hallo]
+Jo bitte? Kann i hälfe?
+Grüezi! Was git's?
+Oh, sali. Meinsch mi?
+Tag wohl! Schöns Wätter, gäll?
+Jo? Aber nur gschwind, i muess wyter.
+
+[abschied]
+Also denn, mach's guet!
+I muess los. Tschau zämme!
+E schöne Daag wünsch i.
+So, i gang emol wyter.

@@ -1,0 +1,168 @@
+# Französisch. Eine Zeile = ein Spruch.
+# In [antwort.…] steht links dein Satz, rechts vom => die Reaktion.
+# {ort} und {strasse} werden im Spiel ersetzt. Höchstens 90 Zeichen pro Satz.
+
+[passant.vorbei]
+Tu veux ma photo ? Elle est payante.
+Belle veste. On te voit depuis Mulhouse.
+Circule, y a rien à voir.
+Encore un qui marche comme s'il avait inventé le trottoir.
+J'étais de bonne humeur. C'était il y a dix secondes.
+Ne me parle pas, j'ai pas fini mon café.
+On se connaît ? Non ? Parfait, on continue comme ça.
+Tu cherches le pont ? Il est tout droit. Vas-y. Longtemps.
+Regarde devant toi, champion.
+Je dis pas bonjour, j'ai déjà donné ce matin.
+
+[passant.im_weg]
+Tu bouges ou je te mets un parcmètre ?
+Pousse-toi, espèce de plot !
+Le trottoir est large, et toi tu choisis mes pieds.
+Tu attends le bus ? Il passe pas à travers moi.
+Un pas à gauche. Ou à droite. Surprends-moi.
+T'es une statue ? Alors il manque les pigeons.
+Recule, tu me caches la boulangerie !
+J'ai une baguette et je sais m'en servir.
+
+[passant.erschreckt]
+Mais ça va pas, non ?! C'est un trottoir !
+Le frein, c'est la pédale du milieu, chauffard !
+T'as eu ton permis dans une pochette-surprise ?
+Eh ! J'ai failli lâcher mes croissants !
+Va rouler sur le Rhin, au moins tu gêneras personne !
+Doucement avec ton grille-pain à roulettes !
+Et le clignotant, c'est pour Noël ?
+Tu vises mal, andouille !
+
+[passant.umgefahren]
+Aïe ! Ma baguette ! Elle avait toute la vie devant elle !
+Bravo. Dix sur dix pour l'atterrissage.
+Je me relève et je t'écris une lettre. Recommandée !
+Mon pantalon ! Il était en solde, il y en aura plus !
+Tu conduis comme on déménage un piano !
+J'ai vu ma vie défiler. Y avait trop de pub.
+C'est ton pare-chocs qui va porter plainte !
+Un pardon, ce serait trop demander, chauffard ?
+
+[fahrer.blockiert]
+Avance ! C'est pas un musée !
+Alors, on dort ? Tu veux un oreiller ?
+La {strasse}, c'est pas ton salon !
+Bouge ta poubelle, j'ai un rendez-vous !
+Mon fromage est en train de fondre, là !
+Même les péniches vont plus vite !
+Tu te gares ou tu prends racine ?
+Dégage de là, espèce de rond-point !
+
+[fahrer.unfall]
+Ma voiture ! Je l'avais lavée ce matin !
+T'as toute la route, et tu prends MA portière !
+C'est du beau travail. Tu fais aussi les cuisines ?
+On fait un constat, et t'as intérêt à avoir un stylo !
+Le contrôle technique, c'était hier ! Hier !
+Tu freines avec quoi, avec l'espoir ?
+Bien joué, l'artiste ! Elle est toute moderne maintenant !
+Mon garagiste te remercie. Moi, non.
+
+[antwort.freundlich]
+Pardon, c'est ma faute. => C'est oublié ! Merci de le dire.
+Tout va bien ? => Très bien, merci ! C'est gentil de demander.
+Bonne journée ! => Merci, à toi aussi ! Elle commence bien.
+Vous avez une très belle veste. => Oh ! Elle attendait ce compliment depuis dix ans.
+Je vous offre un café ? => Avec plaisir ! J'apporte les croissants.
+On est bien accueilli, ici. => Merci ! On fait de notre mieux.
+
+[antwort.frech]
+Vous êtes toujours aussi charmant ? => Non, là je me retiens.
+Vous répétez ça devant la glace ? => Oui, et la glace applaudit.
+Souriez, c'est gratuit ! => Pas le mien. Il est sur devis.
+C'est un avis ou un bulletin météo ? => Un avis de tempête. Prends ton parapluie.
+Je note votre plainte sur un petit nuage. => Descends-en, tu bloques le passage.
+Quelle énergie ! Vous êtes branché où ? => Sur tes nerfs, et le courant passe bien.
+
+[antwort.grob]
+Ferme-la, vieux klaxon ! => Klaxon ? Alors écoute bien : TUUUT !
+Va râler ailleurs, moule à gaufres ! => Moule à gaufres ? Au moins, je sers à quelque chose !
+Lâche-moi, pot de colle ! => C'est toi qui es resté, patate !
+Range ta moustache, elle dit des bêtises ! => J'ai pas de moustache, banane !
+Du balai, espèce de courant d'air ! => Au moins, je passe. Toi, tu coinces !
+Mange ta baguette et tais-toi ! => Avec plaisir. Et t'en auras pas une miette !
+
+[schluss]
+Allez, terminé. J'ai une vie, moi.
+Tu sais quoi ? T'as gagné. Y a pas de prix.
+Je m'en vais avant de t'apprécier.
+Salut. Et surtout, prends ton temps pour revenir.
+
+[fahrer.klau]
+Eh ! C'est ma voiture !
+Il y a encore mes courses dedans !
+Le réservoir est vide. Bonne route.
+Super. Et je rentre comment à Huningue ?
+Rends-la-moi ! Le contrôle technique est demain !
+Elle ne démarre qu'une fois sur deux, bien fait !
+
+[passant.schlag]
+Hé ! Ça va mal finir !
+Aïe ! Attends un peu !
+Tu veux boxer ? Avec plaisir !
+Non mais ça va pas ?!
+Pas le visage ! J'ai une photo demain !
+
+[passant.ko]
+J'ai la tête qui tourne.
+Bon, un point pour toi.
+J'ai vu des étoiles. Trois, comme au restaurant.
+Je raconterai que j'ai glissé.
+
+[passant.sieg]
+Voilà. Maintenant, tu te reposes.
+Et ça, c'était la main gauche.
+Reste couché, c'est plus confortable.
+La prochaine fois, prends rendez-vous.
+
+[antwort.normal]
+C'est par où, la gare ? => Tout droit, puis à gauche. Enfin, je crois.
+Vous avez l'heure ? => L'heure de l'apéro, bientôt.
+Il y a toujours autant de monde ? => Seulement quand il fait beau.
+Vous habitez ici ? => Oui, juste au coin de la rue.
+On peut se garer où ? => Là-bas. Mais regarde bien le panneau.
+On mange où, dans le coin ? => Suis l'odeur du pain chaud.
+
+[kompliment]
+Tu sais quoi ? T'as vraiment bon cœur.
+Des gens aussi gentils, c'est rare. Change pas !
+Au fait, t'as une allure folle aujourd'hui.
+Tu viens de sauver ma journée. Vraiment.
+Avec toi, je partagerais même mon dessert.
+
+[wut.1]
+Oh là. Surveille un peu ton langage.
+Pardon ? J'ai dû mal entendre.
+Eh ben. On a mal dormi, peut-être ?
+On peut le dire plus gentiment, tu sais.
+
+[wut.2]
+Encore un mot comme ça, et ça va chauffer !
+T'as perdu les freins de ta bouche, andouille ?
+Je compte jusqu'à trois. On est déjà à deux !
+Grande gueule ! La moutarde me monte au nez !
+
+[wut.3]
+Ça suffit ! Lève les poings, gros malin !
+Allez, j'enlève ma veste ! On règle ça ici !
+C'était le mot de trop ! Viens là, cornichon !
+Fini de parler ! Tu vas voir de quel bois je me chauffe !
+
+[passant.hallo]
+Oui ? Je peux aider ?
+Bonjour ! Qu'est-ce qu'il y a ?
+Oh, salut. C'est à moi que tu parles ?
+Bonjour ! Beau temps, non ?
+Oui ? Mais vite, je suis pressé par le temps.
+
+[abschied]
+Bon, allez, à la prochaine !
+Je dois filer. Salut !
+Bonne fin de journée.
+Allez, je continue ma route.

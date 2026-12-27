@@ -1,0 +1,49 @@
+{
+  "_info": "Regeln: OSM-Tags -> Strassen, Bruecken, Gelaender. Nach Aenderungen: .venv/bin/python pipeline/build.py",
+  "highway": {
+    "motorway":       {"lanes": 2, "laneWidth": 3.6, "class": "asphalt", "sidewalk": 0, "edgeLine": true, "centerLine": false},
+    "motorway_link":  {"lanes": 1, "laneWidth": 4.5, "class": "asphalt", "sidewalk": 0, "edgeLine": true, "centerLine": false},
+    "primary":        {"lanes": 2, "laneWidth": 3.5, "class": "asphalt", "sidewalk": 2.0, "centerLine": true},
+    "secondary":      {"lanes": 2, "laneWidth": 3.4, "class": "asphalt", "sidewalk": 2.0, "centerLine": true},
+    "primary_link": {"lanes": 1, "laneWidth": 4.0, "class": "asphalt", "sidewalk": 0, "centerLine": false},
+    "secondary_link": {"lanes": 1, "laneWidth": 4.0, "class": "asphalt", "sidewalk": 0, "centerLine": false},
+    "tertiary_link": {"lanes": 1, "laneWidth": 4.0, "class": "asphalt", "sidewalk": 0, "centerLine": false},
+    "tertiary":       {"lanes": 2, "laneWidth": 3.2, "class": "asphalt", "sidewalk": 1.8, "centerLine": true},
+    "unclassified":   {"lanes": 2, "laneWidth": 3.0, "class": "asphalt", "sidewalk": 1.6, "centerLine": false},
+    "residential":    {"lanes": 2, "laneWidth": 2.8, "class": "asphalt", "sidewalk": 1.6, "centerLine": false},
+    "living_street":  {"lanes": 2, "laneWidth": 2.6, "class": "paving",  "sidewalk": 0, "centerLine": false},
+    "service":        {"lanes": 1, "laneWidth": 3.4, "class": "service", "sidewalk": 0, "centerLine": false},
+    "track":          {"lanes": 1, "laneWidth": 2.8, "class": "gravel",  "sidewalk": 0, "centerLine": false},
+    "pedestrian":     {"width": 5.0, "class": "paving"},
+    "cycleway":       {"width": 2.5, "class": "path"},
+    "footway":        {"width": 2.0, "class": "path"},
+    "path":           {"width": 1.8, "class": "gravel"},
+    "steps":          {"width": 2.0, "class": "paving"}
+  },
+  "surfaceTag": {
+    "asphalt": null, "paving_stones": "paving", "sett": "paving", "cobblestone": "paving", "concrete": "concrete",
+    "gravel": "gravel", "fine_gravel": "gravel", "compacted": "gravel", "ground": "gravel", "dirt": "gravel", "grass": "grass"
+  },
+  "railway": {"rail": {"bed": 4.2, "gauge": 1.435, "class": "ballast"}, "tram": {"bed": 0, "gauge": 1.0}},
+  "bridge": {
+    "_info": "Endhoehen kommen aus dem Gelaende, dazwischen spannt sich das Deck wie ein Seil ueber das Gelaende. Boegen stehen unter arch.",
+    "default":  {"thickness": 0.9, "railing": 1.0, "railingType": "bars",   "margin": 0.6, "pierEvery": 22},
+    "motorway": {"thickness": 1.4, "railing": 0.9, "railingType": "solid",  "margin": 1.0, "pierEvery": 30},
+    "footway":  {"thickness": 0.4, "railing": 1.2, "railingType": "bars",   "margin": 0.2, "pierEvery": 25},
+    "path":     {"thickness": 0.5, "railing": 1.2, "railingType": "bars",   "margin": 0.3, "pierEvery": 0},
+    "cycleway": {"thickness": 0.5, "railing": 1.3, "railingType": "bars",   "margin": 0.3, "pierEvery": 25},
+    "steps":    {"thickness": 0.4, "railing": 1.1, "railingType": "bars",   "margin": 0.1, "pierEvery": 0},
+    "rail":     {"thickness": 1.2, "railing": 1.0, "railingType": "bars",   "margin": 0.8, "pierEvery": 20}
+  },
+  "arch": [
+    {"_info": "Bogenbruecken: rise = Hoehe des Scheitels ueber der geraden Verbindung in m, ways = OSM-Nummern der Teilstuecke", "name": "Dreiländerbrücke", "ways": [115101529, 821963390, 207910997], "rise": 5.0, "width": 5.0}
+  ],
+  "barrier": {
+    "wall":           {"height": 1.6, "thickness": 0.3, "color": [172, 164, 150]},
+    "retaining_wall": {"height": 0.9, "thickness": 0.4, "color": [150, 146, 138]},
+    "fence":          {"height": 1.4, "thickness": 0.06, "color": [96, 112, 104]},
+    "hedge":          {"height": 1.5, "thickness": 0.8, "color": [70, 104, 52]},
+    "jersey_barrier": {"height": 0.9, "thickness": 0.5, "color": [188, 186, 180]}
+  },
+  "lampEvery": 32
+}

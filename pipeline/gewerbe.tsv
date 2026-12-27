@@ -1,0 +1,777 @@
+# OSM-Nummer	Art	(leer: echte Namen sind entfernt)	Satirename (steht im Spiel)
+w206111603	animal_boarding		Pension Schnauze Voll
+n2299243179	arts_centre		Das Schiefe Dreieck
+n3215472359	arts_centre		Notenschlamassel
+n7575316871	bank		Bank Tresor Klemmt
+w146255602	bank		Caisse Porte-Monnaie
+w146256042	bank		Banque Peut-être
+n11780996314	bank		Banque Tirelire
+n319511834	bank		Bank Wartemarke
+n319512018	bank		Bankhaus Sparstrumpf
+n453054968	bank		Bankhaus Sparstrumpf
+n13680761935	bank		Geldspucker Automat
+n319511929	bank		Bank Münzrolle
+n5301219743	bank		Münzrolle Obendorf
+n12144966813	bar		Bar jeder Vernunft
+n8956017394	bar		Fisch & Öl-Wechsel
+n6952034344	bar		Unendlich Durst
+n4195040208	bar		Au Petit Pain Sec
+n5983175585	bar		Bruchlandungsstelle
+n6952034345	bar		Limettenbar
+n8956017395	bar		Zur Seekranken Boje
+n10262933063	bar		Mailand oder Madrid
+n9006208240	bar		Achterdeck Achtlos
+n5765336954	bar		Sandkasten ab 18
+n10745141574	bar		Winterflucht
+n5771664603	bar		Zum Roten Dackel
+w146256093	bar		Zum Dreimal Geborenen Durst
+n14124587711	bar		Bar Tikitaka
+n14336334501	bar		Bar Bermudadreieck
+n6635334318	biergarten		Biergarten Eden
+n264401775	biergarten		Zum Zahmen Kater
+n454249685	biergarten		Traubenstübli
+n12396132716	bureau_de_change		Wechselfieber
+n9748222017	cafe		Haus der Altpapiere
+n13154796319	cafe		Café Koma
+n453054964	cafe		Café Wespe
+n260266425	cafe		Café Handbremse
+n3075837239	cafe		Café Rand
+n440108342	cafe		Kaffee Machu Picknick
+n4882169751	cafe		Café du Parking Interdit
+n4266722250	cafe		Crêperie Fettfleck
+n10048055076	cafe		Zur Plitschnassen Ente
+n13680752156	cafe		Vier Brüder, eine Kasse
+n10963078957	cafe		Café Zu Spät Zum Brunch
+n11755871505	cafe		Kaffee & Kreuzworträtsel
+n2434405578	cafe		Kaffeebar Hahnenschrei
+n2849217902	cafe		Kaffee Herzrasen
+n12557443255	cafe		Café Schieluh
+n14342399401	cafe		Kai Ausrede
+n12100207438	cafe		Kaffee Falscher Name
+n11523593677	cafe		Café Sitzfleisch
+n252822648	cafe		Café Strichpunkt
+n12430481901	car_rental		Mietwagen Beule Inklusive
+n11787678085	car_wash		Schaum vor dem Lack
+w1181936004	car_wash		Die Kratzbürste
+w860776645	car_wash		Waschbär Autowäsche
+w1026197718	car_wash		Schrubb & Weg
+n11435341890	car_wash		Waschpark Bleifrei Sauber
+w505295280	car_wash		Waschstrasse Bürstenkuss
+n12256091751	car_wash		Schaumschläger
+w860485584	car_wash		SB – Selber Bürsten
+w152456019	car_wash		Schäumchen wechsel dich
+w860485585	car_wash		Staubsaugers Ruh
+w1339116807	car_wash		Waschstrasse Schaumbart
+n13156069491	casino		Spielothek Leere Tasche
+n9529779005	cinema		Popcorn-Arena
+n1072474406	cinema		Kino Popcornregen
+n428476754	cinema		altes kino neu
+n5756184263	clinic		Klinik Halbtags
+n13156069500	dentist		Zahnklinik Grenzfall
+n9105559273	dentist		Praxis Dr. Plombe
+n10751283206	dentist		Praxis Beisser & Söhne
+n13680752155	dentist		Praxis Dr. Bohrer
+n13156099602	dentist		Gemeinschaftspraxis Karies & Baktus
+n14166455539	dentist		kiefer:schief
+n264401788	doctors		Praxis Dr. Wartezimmer
+w307689366	doctors		Praxis Dr. Husten
+n11762356093	doctors		Praxis Dr. Bittewarten
+n2519556588	doctors		Praxis Dr. Nächsterbitte
+n2519556587	doctors		Praxis Dr. Sagmalaah
+n11297019846	doctors		Praxis Dr. Pflaster
+n2329169195	doctors		Praxis Kommt & Geht
+n9525051358	doctors		Hausärzte Zu-Dritt
+n9100062600	doctors		Praxis Dr. Dünnhäuter
+n9926287126	doctors		Druckkammer Unter Strom
+n5681692985	doctors		Praxis Dr. Überweisung
+n12487097044	doctors		Praxis Dr. Stempel
+n11483104988	doctors		Praxis Dr. Wasserlassen
+n13156069488	doctors		Praxis Rundum Schräg
+n453054959	doctors		Haus der Kittel
+n4195094292	driving_school		Auto-école Abgewürgt
+w562218392	driving_school		Fahrzentrum Bordstein
+n12914177757	driving_school		Fahrschule Schulterblick
+n10782400978	events_venue		Saal Kegelbruder
+n10782400977	events_venue		Raum der Langen Reden
+n5840375213	events_venue		Ostkurve
+n1462710894	events_venue		Saal Stuhlkreis
+n10782400972	events_venue		Saal Kaffeekanne
+n6548449614	events_venue		WERK Ohne Plan
+n13062306975	fast_food		Zum Drehenden Spiess
+n11865727939	fast_food		Grill Sofaecke
+n11435341893	fast_food		Bistro Mit Alles
+n9161196983	fast_food		Grill Glutnest
+n12256091748	fast_food		Zum Flotten Flügel
+n3075837243	fast_food		Döner Wetter
+n13725770650	fast_food		Döner Kebapst
+n10868095043	fast_food		Omelett & Co.
+n5771654585	fast_food		Dönerstag
+n13680740678	fast_food		Zur Knoblauchfahne
+n1070629546	fast_food		Imbiss Brösel
+n247081454	fast_food		Zur Letzten Frikadelle
+n10745159212	fast_food		Bistro Jein
+n4618831145	fast_food		KoDa Pizza & Knoblauch
+n12037553093	fast_food		Les Ofen
+n12800004385	fast_food		Bulette Expedition
+n255325872	fast_food		Bulette Expedition
+n6952034351	fast_food		Bulette Expedition
+w1426267863	fast_food		Dönermeister Scharf
+n6952034352	fast_food		Backfisch Gräte
+n13887950199	fast_food		Dreh & Trink Döner
+n7261553186	fast_food		Pizza Farbenblind
+n10148228207	fast_food		Fritten-Feinde
+n10751277705	fast_food		Chicken Dienstag
+w553629290	fast_food		Snack & Schnack
+n5696431487	fast_food		Döner Mitternacht
+n9881889335	fast_food		Grill Holzkohle Alle
+n10148201499	fast_food		immergelb
+n11503702070	fast_food		Takeaway Oh Nein
+n11787678086	fuel		Tank Top
+n241749714	fuel		Tanke Zapfhahn
+n6015744475	fuel		Tanke Zapfhahn
+n332370062	fuel		Tanke Quittung
+n269450517	fuel		Tanke Dingsda
+n6967476445	fuel		Tanke Bockwurst
+n894788308	fuel		Tanke Motorschaden
+w1181936006	fuel		Tanke Tropft Nach
+w159602929	fuel		Tanke Tropft Nach
+n1882065880	fuel		Tanke Nachfüllbar
+n260443215	fuel		Tanke Nachfüllbar
+n8441660124	fuel		Tanke Nachfüllbar
+n9291071614	fuel		Tanke Nachfüllbar
+n9396525328	fuel		Chariot Grinçant
+n353452474	fuel		Tanke Ölwechsel
+n5299993733	ice_cream		Eiscafé Waffelbruch
+n13013495601	ice_cream		Eiscafé Schmelz
+n5297907968	ice_cream		Eiscafé Tropft
+n10262933059	ice_cream		Puderzucker-Hütte
+n11061208097	language_school		Sprachschule Hä?
+w166011239	nightclub		Südpol
+n443328286	pharmacy		Dackel-Apotheke
+n443328284	pharmacy		Apotheke Hustenreiz
+n3338408013	pharmacy		Apotheke im Einkaufsbunker
+n443328287	pharmacy		Apotheke Pflasterstein
+n453054960	pharmacy		Viertele-Apotheke
+n443328285	pharmacy		Parkverbots-Apotheke
+n3075830202	pharmacy		Pharmacie du Train Raté
+n3075837240	pharmacy		Pharmacie Sirop Amer
+n13524173358	pharmacy		Zur Rheinen Pille
+n440108361	pharmacy		Apotheke Fieberkurve
+n10727661989	pharmacy		Zur Übergewichtigen Waage
+n10210569731	post_office		Gelbe Post Irgendwann
+n6993790248	post_office		Gelber Ärger
+n6997363227	post_office		Gelber Ärger Paketstau
+n260266427	post_office		Poststelle Sie Waren Nicht Da
+n1798963834	post_office		La Poste Restante
+n11886350556	post_office		Pickup & Weg
+n3929506072	post_office		Poscht am Eck
+n5311867142	post_office		Post & Hosensaum
+n319512038	post_office		Post im Kaufrausch
+n5677961581	post_office		Swiss Packtnix
+n13680753086	pub		Kneipe Namenlos
+n252822642	pub		Trattoria Um Die Ecke
+n13680753553	pub		Bistro Schräg
+n6418869943	pub		Café-Bar Krise
+n1072408522	pub		Lokführer Lukullus
+n252822643	pub		Halb Acht Bar
+n1072408442	pub		Steh Auf
+n428476539	pub		Bar Strohhalm
+n2434405583	restaurant		Zum Leeren Teller
+n9283966228	restaurant		Pho Nominal
+w461767600	restaurant		Gasthaus Geschlossene Gesellschaft
+w461767601	restaurant		Zum Kalten Schnitzel
+n13684208270	restaurant		Zum Roten Faden
+w114681742	restaurant		Bistro Grosse Portion
+n13915236978	restaurant		Flachland Beizli
+n2429423961	restaurant		Neue Zunft
+n305431639	restaurant		Zum Trockenen Flussbett
+n4195078685	restaurant		Grill Kartentrick
+w154176676	restaurant		Au Télescope Embué
+n11011266208	restaurant		Orakel vom Nachtisch
+n5784920521	restaurant		Panini Tutti Weg
+w154511690	restaurant		Hof zur Kehrwoche
+n6635277406	restaurant		Stube Zum Letzten Gang
+n252822640	restaurant		Bistro Klein Aber Teuer
+w152654406	restaurant		Weitblick Kurzsicht
+n2416872066	restaurant		Mahlzeit im Sofapark
+n4471527494	restaurant		CTR Alt Entf Chicken
+n5417383697	restaurant		Café Goldfischglas
+n13156099601	restaurant		Café Eurovision
+n13156069484	restaurant		Flügel & Flatter
+n13168428301	restaurant		Zum Goldenen Löffel
+n9161196982	restaurant		Zum Satten Drachen
+n1072408491	restaurant		Gasthaus Kleber
+n12144966311	restaurant		Zur Platane
+n9903742194	restaurant		Bastelstube Heisskleber
+n9986193592	restaurant		Pizzeria Ponyhof
+n258890774	restaurant		Lager Links Hinten
+n5731380921	restaurant		Feinkost Gürkchen
+n8941124218	restaurant		Wok & Weg
+n317816754	restaurant		Zum Bermudadreieck
+n10727873562	restaurant		El Nieselregen
+n9881900127	restaurant		Enoteca pene al dente
+n259153660	restaurant		Kaufspiegel
+n5299993593	restaurant		Lahme Flamme Burger
+n1776999575	restaurant		Pizzeria Kein Rand
+w967857744	restaurant		Gambit
+n5824910029	restaurant		Gasthaus Hässliches Entlein
+n1492746810	restaurant		Gasthaus Nasse Füsse
+n241749720	restaurant		Gasthaus Viereck
+n12601771057	restaurant		Hafechäsli Stinkt
+n10147707962	restaurant		Ha, Neu! Quan
+w154511743	restaurant		Zum Röhrenden Rehpinscher
+n13389429736	restaurant		Hotel Spatz
+n4166185589	restaurant		Grill Rauchmelder
+n252822645	restaurant		Halbinselhof
+n5469287521	restaurant		Hans Wurst
+n1163593415	restaurant		DORNENKRONE
+n2434407899	restaurant		Kiosk der Köche
+n4473418679	restaurant		Kulturcafé Unter Dampf
+n4195078681	restaurant		La Parkplatzetta
+n585133165	restaurant		Schnittlauch
+n9935836179	restaurant		Le Wokuhila
+n10148201507	restaurant		Limonenfalter
+n2365270044	restaurant		Zum Halben Mond
+n264401774	restaurant		Zur Müden Miezekatze
+w115102245	restaurant		Juni Garden
+w93856291	restaurant		Zum November
+n10262933051	restaurant		Mani Pediküra
+w219678463	restaurant		Raststätte Marschverpflegung
+n7553615778	restaurant		Marsala Masala
+n4236925489	restaurant		Steakhouse Muh, Danke
+n5658395217	restaurant		Kantine Dienstag Linsen
+n7673798641	restaurant		Restaurant Tablett
+n5300961265	restaurant		Zugverspätung Express
+n10968751105	restaurant		Wok Pfannenschwung
+n12144979879	restaurant		Naan sowas
+n409818286	restaurant		Nom Ngom Ngom
+n7540841261	restaurant		Nudeltisch
+n443328288	restaurant		Zum Halben Ochsen
+n7578202842	restaurant		Lahm & Lauwarm
+n7856415975	restaurant		Imbiss Gleis Neun
+n13684219333	restaurant		Baklava Zuckerschock
+n1072434043	restaurant		Restaurant Potzblitz
+n4459618291	restaurant		Papperlapapp
+n2434405628	restaurant		Personalmangel
+n8941128717	restaurant		Piccolo Abseits
+n2519548806	restaurant		Pizzeria Nudelherz
+n4055231613	restaurant		Pompös
+n2849213599	restaurant		Raststätte Rastlos
+n2429423963	restaurant		Diner Milchshake
+w154037586	restaurant		Weinstock & Hut
+n12922771351	restaurant		Ponyhofstüble
+n11778383854	restaurant		Restaurant Dachspatz
+n3075830203	restaurant		Restaurant Le Zweitakter
+n14419737201	restaurant		Restaurant Oase Trocken
+n14205826113	restaurant		Restaurant Auswechselbank
+n260266422	restaurant		Hafen Mittagsruhe
+w150545429	restaurant		Ristorante Da Nörgel
+n11780996328	restaurant		S'Schwipsstüblé
+n252822612	restaurant		Zum Kahn
+n290725197	restaurant		Schlüssli
+w152298500	restaurant		Sushi Stäbchenbruch
+n10832213558	restaurant		Rollende Gurke Sushi
+w155536958	restaurant		Restaurant Nachschlag
+n252822644	restaurant		Kebab Wunschlos
+n2485517211	restaurant		FENDER & BENDER
+n5297907967	restaurant		Tadellos Grill
+n5879492124	restaurant		Restaurant Taxi Wartet
+n9529779003	restaurant		Curry Tränenreich
+n247081451	restaurant		Vereinsheim Eigentor
+n11333646669	restaurant		Keller Kerzenschein
+n13154791427	restaurant		Hof zum Rinnsal
+w93856279	restaurant		Zur Flotten Schnägg
+n3338388300	restaurant		Imbiss Super Schmaus
+n10751288505	restaurant		Blitz & Donner Grill
+w90184665	restaurant		Stüble Nichts Zu Verzollen
+n13359234773	restaurant		Zum Geier
+n260266671	restaurant		Zur Blinden Möwe
+n266810611	restaurant		Zur Leeren Patrone
+w112394072	restaurant		Imbiss Jojo
+n11468936784	studio		Ein Busch im Topf Records
+n14407432065	studio		tonStoerung
+w1037294967	theatre		Naturtheater Zeckenbiss
+w100106730	theatre		Theater Souffleuse
+n1776999563	veterinary		Tierarztpraxis Dr. Wauwau
+n11483883349	caterer		Partyservice Resterampe
+n4195078683	caterer		Le Sel Renversé
+n4195094293	dressmaker		Couture à la Reissverschluss
+n11460176485	electrician		Elektro Kurzschluss
+n14172685522	electronics_repair		kaputtNStore
+w149844465	gardener		Garten Unkraut GmbH
+w91885190	joiner		Schreinerei Spanplatte
+n14378161382	joiner		Schreinerei Schiefe Leiste
+n9161196980	key_cutter		Schuh- und Schlüsselverlust
+w860776606	metal_construction		Messing & Messe-Bau
+n5300832037	metal_construction		Schlosserei Klemmt
+w91885201	metal_construction		Zerspanungstechnik Spanisch
+n6635277410	painter		Malerbetrieb Tropf GmbH
+n13680753087	photographer		Foto Augenzu
+n6438783759	photographer		CV Bitte Lächeln
+n11925490310	plasterer		Gips-Kopf & Partner
+n11493827595	roofer		Dachdecker Hochhinaus
+n13188404458	tinsmith		Blechnerei Beule
+w46513038	tinsmith		E-Rad Ladekabel
+w152174056	toolmaker		EI-EI-Automation
+w154492455	turner		fast-feine Drehteile
+w451875474	window_construction		Fensterbau Durchzug
+w786475781	winery		Weingut Kater
+n484528760	winery		Weingut Korkenschmerz
+n13156099607	clinic		Klinik Faltenlos
+n11295440207	physiotherapist		Physio Knacks
+n11295440206	physiotherapist		Praxis Hexenschuss
+n11295461034	physiotherapist		Therapieforum Autsch
+n9974764257	yes		Praxis Räucherstäbchen
+n9529779006	bowling_alley		Bowling Rinne
+n13110958673	bowling_alley		Bowling Fehlwurf
+n5960693695	fitness_centre		Mucki-Bude
+w92000635	fitness_centre		Centre Kaputt
+n10148139636	fitness_centre		Fitness-Gruft
+w23099758	fitness_centre		Freizeitcenter reAKTIV
+w194442993	fitness_centre		Bürohaus Uff
+w84335900	fitness_centre		Turnhalle Weltreise
+w103163188	fitness_centre		Halle Bockspringer
+w547928263	fitness_centre		Fenster Klemmt
+w108746285	fitness_centre		Halle Kategorischer Muskelkater
+w39354792	fitness_centre		Le Schweissfuss
+w146256227	fitness_centre		Maison des Soffas
+w355258110	fitness_centre		Halle Medizinball
+r11796941	fitness_centre		Halle Seilschaft
+w90505580	fitness_centre		Halle Bundesjugendspiele
+w152298514	fitness_centre		Turnbeutel-Halle
+n6418869940	fitness_centre		couch-for-life
+w161717625	sauna		Sauna Fünfte Jahreszeit
+w860419653	advertising_agency		Werbetechnik Lautundbunt
+w91885204	advertising_agency		Werbeagentur Pling
+n13831815132	architect		Architekten Rechterwinkel
+n13156069498	architect		Beton+Beton
+n10236247351	architect		Architekten Einsturz AG
+n5447451058	company		Automatik Schaltgetriebe GmbH
+n2518929664	company		Rückbau Rumms
+n13156069490	company		FäustlingHaus
+n13147162188	company		Galaxis Irgendwas
+n13156005594	company		Montageservice Restschraube
+n13156069496	company		Fakt oder Fake Engineering
+n9571051118	company		Paket ohne Inhalt
+n13156069495	company		Schnell Verarztet
+n14404532054	company		Gasversorgung Vollgas
+n9571051117	company		Prüfstelle Rostloch
+n8151426198	consulting		Tschakka Coaching
+n4543244270	courier		Tempolimit Kurier
+n2518929663	estate_agent		Immo Wucherblick
+w146255625	factory		Block Vier Komma Null
+w146255545	factory		Block Fünf vor Zwölf
+n8129878343	factory		Messtechnik Pi mal Daumen
+n13110660979	factory		Humantechnik Hallo?
+w27821059	factory		Mischanlage Zement-Mal
+w1087751582	factory		Tablettenwerk Beipackzettel
+w41265951	factory		Hafen Trockendock
+r14418974	factory		Chemie Teelöffel
+w1124371170	factory		Werkstatt Gelbes Bähnli
+n6418839030	financial		Vermögensberatung Futsch
+w1118952675	financial		Zentrale Sparstrumpf
+n6418869942	financial		Finanzdienste Luftschloss
+n13443144819	graphic_design		Gebrüder Pixel
+n11524884456	graphic_design		Webdesign Ladebalken
+n13443144820	graphic_design		Mode Komma Strich
+n5619870924	guide		halbwegs real event
+n9283966231	insurance		Kasse Hustenbonbon
+n5299900123	insurance		Versicherung Beilhieb
+n13156069487	insurance		Versicherungen Kleingedrucktes
+n10751273005	insurance		Versicherung Regenschirm
+n10751273706	insurance		Versicherung Nicht Abgedeckt
+n13481557644	it		ausschalten + einschalten GmbH
+n2063894907	logistics		Container-Tetris GmbH
+n14418809056	logistics		Hafenbahn Bummelzug
+n13726089730	moving_company		Umzüge Sofaklemmt
+n11523328553	notary		Notariat Siegel & Seufzer
+w100802955	parish		Kirchenbüro Glockenschlag
+r11505914	railway		Bahnbüro Gleisänderung
+n8008791205	railway		Güterzug Verspätet AG
+n14179952103	telecommunication		Telefon Kein Netz Group
+n2512947435	union		Gewerkschaft Mittagspause
+w868475191	yes		Salon Bügeleisen
+n9105536330	yes		Baudienst Kommt Morgen
+w91887568	yes		Baustelle Dauert
+n4721234250	art		Copy & Paste Gallery
+n13059831655	art		Black Cat Gallery
+w91885199	baby_goods		Kinderwagen Stau
+n5829397195	bag		Lederwaren Zäh
+n10083789609	bakery		Bäckerei Armbrüchig
+n7856405447	bakery		Aux 3 Krümel
+n5613221354	bakery		Backstand Krustenbruch
+n12043007236	bakery		Backpfeife
+n2404104960	bakery		Bäckerei Dachs
+n5372580831	bakery		Bäckerei Heissluft
+n1072421045	bakery		Bäckerei Fritteuse
+n3143485887	bakery		Bäckerei tschau-kakao
+n5297907969	bakery		Bäckerei Schaf
+w154511691	bakery		Zum Krümel
+n12286123809	bakery		Boulangerie Miette
+n12144974693	bakery		Bäckerei Heissluft
+n3749659382	bakery		Bäckerei Heissluft
+n8008905528	bakery		Bäckerei Knust
+n13062306976	bakery		Markt-Bröselei
+n9161196981	bakery		Markt-Bröselei
+n5701854443	bakery		Bäckerei Spott
+w548823972	bathroom_furnishing		Fünf Elemente Bad
+w91885203	bathroom_furnishing		Badausstellung Tropft
+n10148228213	beauty		Beauty Gurkenmaske
+n11780996330	beauty		Salon Wimpernschlag
+n12144979902	beauty		Strass-Stein
+n13156069493	beauty		Disharmonie
+n13156099603	beauty		Exklusiv Naja
+n13524055884	beauty		Kosmetik Lol
+n6635277409	beauty		Nagelstudio Hammer
+n13156099606	beauty		Institut Schönwärs
+n11780996327	beauty		Salon Tupfer
+n4314199562	bed		Matratzen Kuhle
+n9459782527	bed		Betten Morgenmuffel
+n7551673750	beverages		Getränke Kistenschlepp
+n1103229869	bicycle		Bike Surprise
+n2404105496	bicycle		Bikepanne
+n12188562766	bicycle		Velo Achter
+w91886870	bicycle		E-Rad Sesselrad
+n2948339857	bicycle		dreirad - Selbsthilfegruppe
+n11483883350	bicycle		E-Rad Rückenwind
+w522796962	bicycle		Rückenwind Restakku
+n13620666603	bicycle		Rad Speichenbruch
+n13662508647	bicycle		Rad Gegenwind
+n13156069489	bookmaker		Wettbüro Knapp Vorbei
+n10083789610	books		Bücher Eselsohr
+n7856435018	butcher		Metzgerei Wurstegal
+n12144974861	butcher		Metzgerei Hack & Pack
+w154511742	butcher		Metzgerei Hackig
+n7837078977	butcher		Boucherie du Couteau Mou
+n5325086785	butcher		Metzgerei Zäh & Söhne
+n264401781	butcher		Metzgerei Senf Dazu
+w183819142	car		Autohaus Kilometerstand
+n13481848325	car		Autohaus Überholspur
+w151977269	car		Autohaus Dosenblech
+n369031763	car		Autohaus Blinker Defekt
+w112392652	car		Autohaus Kratzer
+w112392655	car		Autohaus Spritschluck
+n1070632389	car		Autohaus Totalschaden
+n8008791200	car		Autohaus Beulenpest
+w860776620	car		Laster & Tugend
+n11493827598	car		Autohaus Stotterstart
+n11493827596	car		Autohaus Probefahrt
+n297321609	car		Autohaus Hupkonzert
+n1912792591	car		Autohaus Handbremse
+w152455887	car		Autohaus Kindersitz
+n11460162328	car_parts		Kolbenfresser
+w92000708	car_repair		Schrauber Aua
+n13742050634	car_repair		Autohaus Aha-Effekt
+n11483883357	car_repair		AM-ENDE
+w91887574	car_repair		Autohaus Ölfleck
+w112394076	car_repair		Reifen Rundlauf
+n9247035899	car_repair		Reifen Plattfuss
+n8916363921	car_repair		Karosserie + Lack KAPUTT
+n9898028945	car_repair		Kfz-Service Wirdteuer
+n11493827597	car_repair		Autohaus Stotterstart
+n9928618050	car_repair		Kuckucksuhr Kfz
+w154492452	car_repair		Kfz Vorbesitzer
+n11854125338	car_repair		Garage Bremsenquietsch
+n9571051119	car_repair		Garage Abgewürgt
+n5297907966	chemist		Drogerie Runzel
+n1072434083	chemist		Drogerie Wattebausch
+n10083789608	chemist		Drogerie Schaumbad
+n6952034358	chemist		Zwei Pfennig Drogerie
+w114135559	chemist		Zwei Pfennig Drogerie
+w92222180	chemist		Zwei Pfennig Drogerie
+n10083363803	clothes		Mode Parfümwolke
+n9935836180	clothes		Moda Knitterfrei
+n6068889653	clothes		Mode Umkleide Drei
+n10148201512	clothes		Juwelier Glitzerstein
+n9935836176	clothes		Strumpf Laufmasche
+n1072474429	clothes		Mode Lagerfeuer
+n9459782525	clothes		Latzhosen Boutique
+n4721234249	clothes		Latzhosen Outlet
+n6952034349	clothes		Mode Vorgestern
+n9459782519	clothes		Bistro Lockenkopf
+n9459782523	clothes		Jeans Hochwasser
+n10083789613	clothes		Strampler & Co.
+n9459782521	clothes		Jeans Roh & Steif
+n1300683088	clothes		Sporthaus Seitenlinie
+n10148201513	clothes		Mode Fragezeichen
+n6068889658	clothes		Mode Fragezeichen
+n6952034350	clothes		Mode Einmal Waschen
+n10148228209	clothes		Mode Zu Laut Zu Dunkel
+n10148211517	clothes		Wäsche Doppelschleife
+n5084154414	clothes		Jeans Flickwerk
+n6952034362	clothes		Jeans Umleitung
+n5084154418	clothes		Textil Kratzt
+n10148228211	clothes		Hype Vorbei
+n10148201511	clothes		Seife & Seufzer
+n10083363801	clothes		Hosenladen Nietnagel
+n9459782520	clothes		Dachboden
+n10148228208	clothes		Mode Lange Leitung
+n10148211518	clothes		Mode Segeltörn
+n9283966227	clothes		Polo
+n9935836178	clothes		Textil Knopf Ab
+n6952034347	clothes		Mode Neonlicht
+n10148201514	clothes		Mode Letztes Stück
+n9935836177	clothes		Mode Letztes Stück
+n4071405704	clothes		Weddings Ohne Gewähr
+n10083789614	clothes		Modehaus Rolltreppe
+n11483443668	clothes		Pipi-Langsocke
+n9459782524	clothes		Sport Seitenstechen
+n10083363800	clothes		Jeans Nochmal
+n10048055077	clothes		Walzer
+n9459782528	clothes		Unterhosen Outlet
+n6952034359	clothes		Mode Wühltisch
+w114135556	clothes		Mode Wühltisch
+n11662630469	clothes		Fashion Wühltisch
+n9459782522	clothes		Mode Nadelstreif
+n10148201516	clothes		Dessous Zwickt
+n10148228204	clothes		Pflanzenkleid
+w205107505	clothes		Sport Muskelkater Outlet
+n10148201515	clothes		Herrenmode Kneifbund
+n10148228215	clothes		Damenmode Reisst Nie
+n10148201508	coffee		Espresso Zappelig
+n9178129935	computer		krampf & partner
+n4195094290	confectionery		Avenue des Caries
+n10148228214	confectionery		World of Zahnarzt
+n10727873564	convenience		Spätkauf Immerzu
+n3215472427	convenience		Haus der Kurse
+n5706124381	convenience		Zapfhahn Shop
+n8124548835	convenience		Market Knapp Daneben
+n7600221842	convenience		Dingsda Flott
+n4217395821	convenience		Epicerie Tout Trop Cher
+n4195078684	convenience		Epicerie Sauveur de la Soif
+n6967476446	convenience		Tankshop Bockwurst
+n7673777045	convenience		Kleiner Hunger
+n7674189838	convenience		Kleiner Hunger
+n10727873561	convenience		Mini Minus Market
+n9663533644	convenience		Tante-Emma-Koma-Lädeli
+w219678462	convenience		Shop Nachfüllbar
+w91887571	convenience		Nachfüllbar Select
+n330020401	convenience		Tanke-Schön-Shop
+n11525412360	copyshop		Kopie der Kopie
+n13154832155	cosmetics		Kosmetik Wattepad
+n5300793279	curtain		Gardinen Predigt
+n8008791201	department_store		Kaufrausch
+n9807276339	department_store		Krimskrams Etage
+n11435341891	doityourself		Dübelschwund Abholzentrum
+w1239444840	doityourself		Baumarkt Dübelschwund
+w1232728098	doityourself		Dübelschwund Drive In
+n14384268622	dry_cleaning		Reinigung Fleck Bleibt
+n14384268623	dry_cleaning		Reinigung Bügelfalte
+n7856422660	e-cigarette		Dampfplauderer
+n5325111801	electronics		Elektro Mattscheibe
+n7091125431	electronics		Elektrohaus Wackelkontakt
+n13180273493	electronics		Elektronik Kabelsalat
+n6952034343	erotic		Boutique Diskret
+w149844471	fabric		Blaukählchen
+n13092360548	farm		Hofladen Ehrliches Ei
+n7008911502	farm		Gemüsebau Krumme Gurke
+n12070236391	farm		Hof Fallobst
+n4700028127	farm		Wyyguet Pegelstand
+n2033289060	florist		Fleurs Fanées
+n7823970693	florist		Blumen Welke
+w804684697	florist		Blumenhaus Giesskanne
+n4195094291	florist		Fleurs du Mal Arrosées
+n10751283205	florist		Blumenwelt Kaktus
+n13369425080	florist		Einzelstiel
+n9459782526	furniture		Betten Lattenrost
+w91882491	furniture		GIGA Möbel
+n6403861810	furniture		Möbel Tuttifrutti
+n11460162329	furniture		Raumkonzepte Schiefe Wand
+w149844490	furniture		Bürostuhl & Sühne
+w92387298	furniture		Sitz!
+n12229831583	furniture		Sitzfleisch Laden
+w196642543	furniture		Sitzfleisch Haus
+n7216478986	furniture		Ostquai West
+w183818853	furniture		Sofapark Binzen
+n440123489	garden_centre		Gartencenter Giesskännle
+n7856417462	hairdresser		Hairgott
+n6635277411	hairdresser		Schnittlauchlocke Friseurstüble
+n13680742054	hairdresser		Hairlich Gallery
+n6780075659	hairdresser		Coiffeur Hin & Hair
+n8124548832	hairdresser		Coiffeur Phantomschnitt
+n11780996329	hairdresser		Coiffure Mauvais Poil
+n13156069492	hairdresser		Cut-astrophe
+n3215472775	hairdresser		Kamm In
+n5299900122	hairdresser		Friseur Vier Haareszeiten
+n7592506532	hairdresser		Pony & Clyde
+n8760853285	hairdresser		Friseur Scharf Daneben
+n1309939254	hairdresser		HaarSpalterei
+n4364596789	hairdresser		Hair cut Kurve
+n10289298935	hairdresser		Friseur Löwenmähne
+n4195040205	hairdresser		Dissonance Coiffure
+n9997095695	hairdresser		Kopfsache
+n6418869941	hairdresser		Hairstudio Gesellenprüfung
+n10745159211	hairdresser		Pechsträhne
+w91885197	hardware		Technik Center Gebrauchsanweisung
+n6952034356	health_food		Zum Dinkelbold
+n9935836181	health_food		Reformhaus Körnerkiste
+n10312940126	hearing_aids		wie.bitte.
+n453054966	hifi		Hifi Rauschen
+n10751290705	houseware		Knitterlook
+n10148201500	interior_decoration		Kerzen & Kissen Koller
+n10148228212	interior_decoration		Geschenke Staubfänger
+n13684608922	interior_decoration		Gardinen Faltenwurf
+n13680756362	jewelry		Alt & Güldig
+n10148228216	jewelry		Schmuck Vom Automaten
+n6952034348	jewelry		Schmuck Vom Automaten
+n10693814962	jewelry		Uhren Zeitlos Spät
+n8272055867	jewelry		Goldschmiede Katzengold
+n12734372432	jewelry		Juwelier Klunker
+n11780996319	jewelry		O Kieselstein
+n14417218901	kiosk		Klimbim Lädeli
+n10031154483	kiosk		Tabac Pointe
+n13585119934	kiosk		Nimm & Renn
+n10262933056	kiosk		k-o kiosk
+n10727873563	kiosk		ko-kiosk
+w1234665090	kitchen		Küchen Topf & Deckel
+w174654138	kitchen		Küchen Dünn
+w91885194	kitchen		Märchen Küchen
+n13156099605	kitchen		Küchen Herdplatte Heiss
+w91885205	kitchen		Giga Küchen
+n14181535221	kitchen		PLANLOS Küchen
+n12851630493	kitchen		Küchen Nullachtfünfzehn
+n11787678083	laundry		Wasch Mi
+n13156005595	locksmith		Schlüsseldienst Ausgesperrt
+w1060244799	mall		Galerie Schiefer Rahmen
+w149789436	mall		Einkauf-Atoll
+w26307829	mall		Einkaufsbunker
+w315432321	mall		Center Rolltreppe Steht
+n13686517416	massage		Massage Knetmasse
+n4195094289	massage		Massages Aïe Aïe
+n6635277408	massage		Massage Knack & Back
+n5297907972	medical_supply		Sanitätshaus Krückstock
+n4071405700	medical_supply		Sanitätshaus Stützstrumpf
+n4071405703	mobile_phone		Handy Kaputt
+n7433550710	mobile_phone		Mobilfunkloch
+n7556295359	mobile_phone		Handy Akku Leer
+n7556393382	mobile_phone		Handy Displaybruch
+n14172685523	mobile_phone		Handy Funkloch
+n13680757411	motorcycle		Motorrad Helmpflicht
+w148660321	motorcycle		Zweirad Knatterton
+n4455020656	motorcycle		Motorrad Helmfrisur
+n2513564836	motorcycle		Motorrad-Kurve
+n10210569730	newsagent		Kiosk Schlagzeile
+n10148201503	nutrition_supplements		Studio Schweissperle
+n10148201504	optician		Optik Nasenabdruck
+n6068889654	optician		Brillen Beschlagen
+n10751288506	optician		Optik Unscharf
+n12205703171	optician		Opticien Lunettes Perdues
+n7856426604	optician		Lunettes Rayées
+n10733173046	optician		Optik Sternguckerei
+n7856427063	optician		Opticien Lorgnon
+n14172685524	optician		Optik Durchblick
+n4071405701	optician		contra optik
+n1289146776	paint		Farben Kleckser
+n10083363802	perfumery		Duftwolke
+w91885214	pet		Tierfutter Knurrmagen
+n6952034346	pet		Goldfisch & Freunde
+n13474530252	pet		Hundesalon Nasse Nase
+n13156069494	photo		Foto Doppelkinn
+n11805438786	photo		Foto Gegenlicht
+w154511741	photovoltaic		Wolken Elements
+n11460176483	printing		Druck Ausfall
+w600390659	rental		Schaufel Rentals
+n11129515251	second_hand		Wunderlampe Zweite Hand
+w154181701	second_hand		Dépôt - Bouteille
+n6952034353	shoes		Schuhe Blase
+n10148228210	shoes		Schuhhaus Zeh
+n10148201509	shoes		Turnschuh Lager
+n6952034355	shoes		Schuhe Absatzbruch
+n10148201498	spices		Feinkost Schluckprobe
+n8297125516	sports		Bergsport Seilsalat
+n5058298104	sports		Reisebedarf Rucksack
+n7631502890	sports		Verfahren Sport
+n13156069485	sports		Reitsport Hü & Hott
+n8283667663	storage_rental		Lager Kellerersatz
+n1640890546	supermarket		Karton auf Palette
+w24370083	supermarket		Karton auf Palette
+w51787108	supermarket		Karton auf Palette
+n5599176040	supermarket		Rübe & Gewissen
+n8008791202	supermarket		Rübe & Gewissen
+n13156069486	supermarket		Market Unterstes Regal
+n8098492385	supermarket		Dingsda Markt
+n6068889655	supermarket		Discount Sparbrötchen
+n8882968610	supermarket		Express Sparbrötchen
+n8283660548	supermarket		Market Ladenhüter
+n11011037968	supermarket		Zum Vollen Korb
+w92386408	supermarket		Käsetheke Endlos
+n10083789611	supermarket		Mittelgang Wunderland
+w51786446	supermarket		Mittelgang Wunderland
+n6952034357	supermarket		Einkaufswagen Eiert
+n2485517212	supermarket		Orangensaft & Co.
+n7673760806	supermarket		Orangensaft Partner
+w101434017	supermarket		Gleich ums Eck
+w452154684	supermarket		Naturkost für Manche!
+w152195548	supermarket		Tüte Kostet Extra
+n4348907192	supermarket		Schnäppchen Schlucht
+w46513045	supermarket		Rabattmarke
+n1072434038	supermarket		Kassenschlange Nord
+n10083789612	supermarket		Kassenschlange Nord
+n1640890564	supermarket		Kassenschlange Nord
+w600388097	supermarket		Kassenschlange Nord
+n14211137405	supermarket		Market Balanceakt
+n9396525327	supermarket		Super Chariot
+n5272631400	tailor		Atelier Kleid & Leid
+n9844633978	tailor		Änderungsschneiderei Nadelöhr
+n14384270122	tailor		Änderungsschneiderei Hochwasser
+n10182609307	tailor		Schneiderei Fadenriss
+n10262933048	tailor		Sicherheitsnadel
+n7230727981	tattoo		Waschbär Tattoo
+n12901971838	tea		Tea & Trink
+n10148201501	tea		Tee Zieht Noch
+n10148201502	tobacco		BOXENSTOPP
+n9283966230	tobacco		Rauchzeichen
+n10751278606	toys		Modelleisenbahnen Entgleist
+n6952034360	toys		Spielwaren Bauklotz
+n6068889656	toys		Spielzeug Batterien Fehlen
+n11493827599	trade		Fliesen Schiefgelegt
+n13742050635	trade		Bauelemente Gelee
+n11755871506	travel_agency		Reisebüro Fernweh-weh
+n9283966226	travel_agency		Reisebüro Fernweh-weh
+n5084154415	variety_store		Restposten Rambazamba
+n5084154419	variety_store		Kruschtelkiste
+n9595384624	watches		Uhrmacher Nachgeht
+w868117920	wine		Genossenschaft Edle Traube
+n9179450228	yes		Metallbau Funkenflug
+w91885212	yes		Dies & Das Eckle
+n7001672587	apartment		Keller-Étage
+n11079443711	caravan_site		Wohnmobilstellplatz Badelatsch
+n14247457017	gallery		Artgenossen
+w196642513	gallery		Sitzfleisch Gallery
+n264401780	guest_house		Gästehaus Einmal Eimer
+n247882032	guest_house		Gasthaus zur Dornenkrone
+n6635334317	guest_house		Gästehaus Kleber
+w122498809	guest_house		Gästehaus Schlafmütze
+n6635277405	guest_house		Pension Croissant
+n3885273610	guest_house		Pension Knarrdiele
+w101419772	guest_house		Pension zur Dorne
+w100652578	hotel		Hotel Garnix
+n12459526152	hotel		Bistro Platz Zuviel
+n4062902269	hotel		Platz Zuviel Terrasse
+n9178129936	hotel		Büro Klammeraffe
+n8129603181	hotel		Hotel Bettkante
+n11025265783	hotel		Hotel Minibar Leer
+n3987500922	hotel		Hotel Garderobe
+w100652577	hotel		Gasthaus zur Dornenkrone
+n4974187421	hotel		Go2schnarch Hotel
+n1044345123	hotel		Zimmerpflanzen Verdurstet
+n4314193198	hotel		Gästehaus Frühstück Weg
+w102012974	hotel		Hotel Hässliches Entlein
+n1309939258	hotel		Hotel Garnichts
+n2028899939	hotel		Hôtel du Verlassen
+n6644496174	hotel		Hotel Zahmer Kater
+n9595456195	hotel		Hotel Potzblitz
+n250157623	hotel		Betten Federleicht
+w205116631	hotel		Hotel Niederlaage
+w92000630	hotel		Hotel Kopfkissen
+n1072474400	motel		Motel Minimilian
+n11537722918	museum		Museum Knall & Rauch
+n252822610	museum		Hafenmuseum Ahoi
+n12834713768	museum		Museum Alter Traktor
+n454150076	museum		Museum Gute Stube
+n6114275469	museum		Museum Letzter Faden
+w100789486	museum		Museum Bitte Leise
+w146259158	museum		Musée Hystérique
+w100784190	museum		Treppenhus
+w208410276	museum		Sitzfleisch Museum
+w603901815	museum		Sitzfleisch Lager

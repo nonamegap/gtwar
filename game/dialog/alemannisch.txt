@@ -1,0 +1,168 @@
+# Alemannisch, wie man es im Markgräflerland etwa spricht.
+# Eine Zeile = ein Spruch. In [antwort.…] steht links dein Satz, rechts vom => die Reaktion.
+# {ort} und {strasse} werden im Spiel ersetzt. Höchstens 90 Zeichen pro Satz.
+
+[passant.vorbei]
+Was luegsch so? Hesch no nie ebber laufe gseh?
+Gang witer, do git's nüt z hole.
+Jo wer chunnt denn do? Niemer Wichtigs, wien i sieh.
+Hüt laufe wieder Lüt umenand, do chasch nur no stuune.
+Die Jacke lüchtet bis uf Lörrach übere.
+I ha hüt no nüt gschafft und bi scho müed vo dir.
+Z {ort} isch's so schön gsi. Bis grad ebe.
+Du laufsch wie ne Gutedelfläsche ohni Bode.
+Sag nüt. I will's gar nit wüsse.
+Hesch du nüt z tue? I au nit, aber i mach's daheim.
+
+[passant.im_weg]
+Gang e Schritt uf d Site, du Gartepfoste!
+Do stohsch guet. Eifach nit vor mir!
+Bisch agwachse oder chunnt do no öbbis?
+Wenn d scho im Weg stohsch, chasch au mi Täsche trage.
+I ha Zit. Aber nit für di.
+Schaff Platz, i ha ne Zibelewaie im Ofe!
+Chumm mr nit so noch, i ha hüt no kei Kaffi gha.
+Stand doch in d Rebe, do bruche si no Stecke.
+
+[passant.erschreckt]
+Goht's no, du Raser? Do laufe Lüt!
+Hesch dr Füererschiin uf dr Chilbi gwunne?
+Bremse! Des isch des ander Pedal, du Schofseckel!
+Fahr langsam, du Gurkehobel!
+Jetz isch mr vor Schreck dr Speck us dr Täsche gheit!
+Des isch e Trottoir und kei Flugplatz!
+Mit dere Rostlaube au no pressiere!
+Heilandzack! Mi Herz isch scho uf dr Tüllinger Berg gumpt!
+
+[passant.umgefahren]
+Autsch! Des goht uf di Rechnig, Bürschtli!
+Jetz lieg i do wie ne Maikäfer.
+Mini guete Hose! Die hän erst zwanzig Johr!
+Zahlsch du dr Doktor oder zahlsch du dr Wi? Am beste beides!
+I bi scho vo besserem Blech agfahre worde!
+Wart nur, i stand gli uf. Gli. Grad gli.
+D Eier sin alli hi! Alli zeh!
+Des sag i dinere Mueter!
+
+[fahrer.blockiert]
+Fahr halt zue! I will hüt no heim!
+Bisch igschlofe oder was?
+D {strasse} ghört nit dir ellei!
+Weg do! S Veschper wird chalt!
+Do chönnt jo ne Schneck überhole!
+Uf was wartsch? Uf d Wiilese?
+Mach vüri, du Bremsklotz!
+Wenn i Stau will, fahr i z Basel über d Gränze!
+
+[fahrer.unfall]
+Mi Auto! Du Dolle, du!
+Heiligs Blechle, lueg di Beule aa!
+Des isch nagelneu gsi! Vor fuffzeh Johr!
+Hesch du d Auge uf em Rucksitz?
+Jetz hänkt dr Auspuff im Rhii!
+Du fahrsch, wie anderi Holz hacke!
+Des wird tüür, Freundli. Und zwar für di!
+Bravo! No einisch, d ander Site isch no ganz!
+
+[antwort.freundlich]
+Tschuldigung, des han i nit welle. => Scho vergesse! Schön, dass de's saisch.
+Isch alles guet bi Ihne? => Jo, danke! Schön, dass ebber frogt.
+En schöne Dag no! => Danke, dir au! Jetz isch er scho schöner.
+Sie hän aber e schöne Huet! => Oh! Den het mir d Oma gstrickt.
+I zahl Ihne e Viertele. => Jetz schwätzsch du mini Sproch!
+Bi euch isch's eifach am schönste. => Gell? Mir sage's nume nit so luut.
+
+[antwort.frech]
+Sin Sie immer so luschtig? => Nei, am Mentig bin i no viel schlimmer.
+Mit Ihne chönnt mr Milch suur mache. => Und mit dir s Güllefass abdichte!
+Schwätze Sie au mit em Gartezwerg so? => Der git wenigstens kei dummi Antwort.
+Isch des e Gspröch oder e Wetterwarnig? => Beides. Zieh dr e Mütze aa.
+I wär schneller weg, wenn Sie nit so interessant wäre. => Schliimer! Aber schwätz ruhig witer.
+Do bruchsch jo Gummistiefel bi so viel Charme. => Dini Jacke basst eh scho uf e Traktor.
+
+[antwort.grob]
+Halt dr Schnabel, du Bruddler! => Bruddle isch bi uns Kultur, du Ruech!
+Gang heim und schnurr d Wand aa! => D Wand het meh Verstand als du!
+Verschwind, du alte Rebstecke! => Rebstecke? An mir wachst wenigstens öbbis!
+Mach dr Lade zue! => Mach du zerst dini Garage uf und fahr rii!
+Du gohsch mr uf dr Wecker! => Denn wach emol uf, du Schlofchappe!
+Läck mr doch am Ärmel! => Der isch mr z dreckig, du Dreckspatz!
+
+[schluss]
+So, jetz langt's. I muess in d Rebe.
+Jetz gang i. S Veschper wartet, du nit.
+Mit dir schwätze isch wie Güsel sortiere.
+Adie. Und chumm jo nit hinterher!
+
+[fahrer.klau]
+He! Des isch mi Karre!
+Do isch no de Ichauf drin, du Lump!
+Bisch du nit ganz bache? Mi Auto!
+De Tank isch leer, viel Vergnüege!
+Nimm en halt, de TÜV isch morn.
+Un wie chumm i jetz heim uf Haltinge?
+
+[passant.schlag]
+Hoi! Des git Ärger!
+Aua! Wart numme!
+Boxe witt? Des chasch ha!
+Goht's no?! Dir zeig i's!
+I ha scho Räbstöck umgmacht, die sin dicker gsi!
+
+[passant.ko]
+Mir isch ganz sturm.
+Guet, des isch di Punkt gsi.
+I ha Sternli gseh. Am helle Daag!
+Jetz bruch i e Viertele.
+
+[passant.sieg]
+So. Jetz lisch guet.
+Des chunnt vom Holz spalte.
+Blib numme ligge, s isch gmüetlich.
+S nägscht Mol frogsch zerscht.
+
+[antwort.normal]
+Wo goht's do zum Bahnhof? => Grad us, un denn frogsch no emol.
+Wie spot isch's? => Zit für e Veschper.
+Isch do immer so viel los? => Nume wenn d Sunne schint.
+Wohne Sie do? => Jo, scho immer. Un mi Vatter au.
+Wo cha mr do parke? => Do vorne. Aber denk an d Parkschibe.
+Git's do öbbis z esse? => Jo, eifach dr Nase noo.
+
+[kompliment]
+Weisch was? Du bisch e ganz e liebe Mensch.
+So netti Lüt trifft mr selte. Blib so!
+Du siehsch hüt aber guet us!
+Du hesch mir dr Dag grettet, ehrlich.
+Mit dir dät i sogar Rebe schnide.
+
+[wut.1]
+Hoppla. Pass uf di Ton uf, gell.
+Wie bitte? Do han i mi verhört, oder?
+Oha. Het do ebber schlecht gschlofe?
+Des goht au fründliger, mi Liebe.
+
+[wut.2]
+No ei so ne Spruch, un es chlepft!
+Di Schnurre het wohl kei Bremse, du Dubel!
+I zell jetz uf drei. Zwei hämmer scho!
+Du Großmuul! Mir stigt langsam dr Dampf uf!
+
+[wut.3]
+Jetz langt's! Füst ufe, du Lappi!
+So! Chittel ab! Des mache mr do un jetz us!
+Des isch eine z viel gsi! Chumm numme do ane!
+Fertig gschwätzt! Jetz git's eini uf d Chappe!
+
+[passant.hallo]
+Jo bitte? Cha i helfe?
+Sali! Was git's?
+Oh, hoi. Meinsch mi?
+Tag! Schön Wetter, gell?
+Jo? Aber nume churz, i muess witer.
+
+[abschied]
+Also denn, mach's guet!
+I muess los. Ade!
+E schöne Dag no.
+So, i gang emol witer.

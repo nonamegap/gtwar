@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- GTWAR, Copyright 2026 nonamegap. Weiterentwicklung nur mit ausdruecklicher Freigabe des Erstellers nonamegap, Anfragen an erezserhan@gmail.com. Siehe LICENSE.md. -->
+<html lang="de"><head><meta charset="utf-8"><title>GTWAR – Grand Theft Weil am Rhein</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script></head>
+<body><canvas id="view"></canvas>
+<div id="hud" hidden>
+  <canvas id="compass" aria-hidden="true"></canvas><div id="place"><div id="street"></div><div id="area"></div></div><div id="hint"></div><div id="note" role="status"></div><div id="fight" hidden><div><span>Du</span><i><b></b></i></div><div class="foe"><span></span><i><b></b></i></div></div>
+  <canvas id="mini" width="600" height="380" aria-label="Karte"></canvas>
+  <div id="speed"><b>0</b><span>km/h</span></div>
+</div>
+<section id="map" aria-label="Karte" hidden>
+  <canvas id="bigmap"></canvas>
+  <div id="side"><h2>Wegpunkte</h2><p id="nopins">Klicke auf die Karte, um einen Wegpunkt zu setzen. Die schnellste Route erscheint sofort. Ein Klick auf den Wegpunkt löscht ihn.</p><ol id="pins"></ol><p id="mapnote" role="status"></p><button id="clear" hidden>Alle löschen</button></div>
+  <div id="maptools"><button id="zoomin" aria-label="Vergrößern">+</button><button id="zoomout" aria-label="Verkleinern">−</button><button id="here">Mein Auto</button></div>
+  <button id="closemap">Weiterfahren (M)</button>
+</section>
+<div id="fade"></div><div id="speaker" aria-hidden="true" hidden><span></span></div><div id="talk" aria-live="polite"></div><div id="reply" role="group" aria-label="Antworten" hidden></div>
+<section id="menu" aria-label="Einstellungen" hidden></section>
+<button id="gear" aria-label="Einstellungen" aria-expanded="false" title="Einstellungen (O)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="7" r="2.700" fill="none" stroke="currentColor" stroke-width="2.200"/><circle cx="8" cy="17" r="2.700" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button>
+<button id="music" aria-label="Musik" aria-pressed="true">♪</button>
+<div id="veil"></div><div id="intro"><p id="spot"><b></b><span></span></p><div class="sign"><h1>GTWAR</h1><p>Grand Theft<br>Weil am Rhein</p></div>
+  <button id="go" disabled>Lädt …</button>
+  <dl><div><dt>W A S D / Pfeile</dt><dd>Fahren</dd></div><div><dt>Leertaste</dt><dd>Handbremse / Springen</dd></div><div><dt>F</dt><dd>Ein- und Aussteigen (auch während der Fahrt), Autos klauen, Läden betreten</dd></div><div><dt>E</dt><dd>Hupen / Leute ansprechen</dd></div><div><dt>Q</dt><dd>Boxen</dd></div><div><dt>R</dt><dd>Beim Boxen: Decken. Sonst: zurück auf die Straße; mehrmals: höher, mit Schwung</dd></div><div><dt>1 2 3 4</dt><dd>Antworten</dd></div><div><dt>Umschalt</dt><dd>halten: Sprinten, schnell schwimmen</dd></div><div><dt>Maus ziehen</dt><dd>Umschauen</dd></div><div><dt>C</dt><dd>Kamera</dd></div><div><dt>M</dt><dd>Karte und Wegpunkte</dd></div><div><dt>O</dt><dd>Einstellungen: Wetter, Uhrzeit, Ton</dd></div><div><dt>N</dt><dd>Musik an/aus</dd></div><div><dt>T</dt><dd>Geräusche an/aus</dd></div></dl></div>
+<footer id="credit"><span>Gebäude, Gelände: Datenquelle: <a href="https://www.lgl-bw.de" target="_blank" rel="noopener">LGL, www.lgl-bw.de</a>, <a href="https://www.govdata.de/dl-de/by-2-0" target="_blank" rel="noopener">dl-de/by-2-0</a> (bearbeitet), © <a href="https://www.swisstopo.admin.ch" target="_blank" rel="noopener">swisstopo</a>, <a href="https://geoservices.ign.fr/bdtopo" target="_blank" rel="noopener">IGN – BD TOPO, RGE ALTI</a>, <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/" target="_blank" rel="noopener">Licence Ouverte 2.0</a></span><span>Straßen, Brücken: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a>, ODbL</span><span>Musik: <a href="https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/west-coast-1" target="_blank" rel="noopener">„West Coast“</a> von Ketsa, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></footer>
+<script type="module" src="js/main.js"></script></body></html>
