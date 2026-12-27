@@ -4,6 +4,8 @@ Open-World-Browserspiel in Weil am Rhein mit Gelände, Häusern und Straßen aus
 
 ![Weil am Rhein](bilder/M13-01-startbild.jpg)
 
+**Im Browser spielen:** https://nonamegap.github.io/gtwar/ (am besten am Computer mit Tastatur)
+
 ## Starten
 1. Repository klonen oder als ZIP laden (rund 1 GB, die fertige Karte liegt bei).
 2. `python3 start.py` im Ordner ausführen. Es braucht nur Python 3, nichts muss installiert werden.

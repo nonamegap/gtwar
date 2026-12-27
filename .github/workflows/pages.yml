@@ -1,0 +1,34 @@
+# Stellt das Spiel als Webseite bereit: https://nonamegap.github.io/gtwar/
+name: Spiel veroeffentlichen
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  seite:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - name: Spiel und Karte zusammenstellen
+        run: |
+          mkdir _site
+          cp -r game/. _site/
+          cp -r data/tiles _site/tiles
+          cp LICENSE.md _site/
+          # Kartendateien packen, das Spiel entpackt sie beim Laden (game/js/world.js)
+          find _site/tiles -name '*.bin' -print0 | xargs -0 -P 4 -I{} sh -c 'gzip -6 -n -c "$1" > "$1.gz" && mv "$1.gz" "$1"' _ {}
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v5
+      - id: pages
+        uses: actions/deploy-pages@v5

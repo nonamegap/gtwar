@@ -8,6 +8,8 @@ import { Border } from './border.js';
 import { Garage } from './garage.js';
 import { Tunnel } from './tunnel.js';
 import { vines } from './reben.js';
+/** Kartendatei lesen. Auf GitHub Pages liegt sie gzip-gepackt (.github/workflows/pages.yml), lokal ungepackt. */
+const unpack = async (r) => { const b = await r.arrayBuffer(), h = new Uint8Array(b, 0, Math.min(2, b.byteLength)); return h[0] === 31 && h[1] === 139 ? new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : b; };
 
 const HASH = 8, WATER = 5, TYPES = { f4: Float32Array, u4: Uint32Array, u2: Uint16Array, u1: Uint8Array, i1: Int8Array };
 const key = (i, j) => i * 100003 + j;
@@ -31,7 +33,7 @@ export class World {
   async horizon() {
     const mat = this.farMat = snowy(new THREE.MeshLambertMaterial({ vertexColors: true }));
     await Promise.all(this.index.tiles.map(async (name) => {
-      const [atlas, m, buf] = await Promise.all([fetch(`tiles/${name}/map.json`).then((r) => r.json()), fetch(`tiles/${name}/far.json`).then((r) => r.json()), fetch(`tiles/${name}/far.bin`).then((r) => r.arrayBuffer())]), A = (n) => { const [o, l, t] = m.parts[n]; return new TYPES[t](buf, o, l); }, g = new THREE.BufferGeometry();
+      const [atlas, m, buf] = await Promise.all([fetch(`tiles/${name}/map.json`).then((r) => r.json()), fetch(`tiles/${name}/far.json`).then((r) => r.json()), fetch(`tiles/${name}/far.bin`).then(unpack)]), A = (n) => { const [o, l, t] = m.parts[n]; return new TYPES[t](buf, o, l); }, g = new THREE.BufferGeometry();
       g.setAttribute('position', new THREE.BufferAttribute(A('pos'), 3)); g.setAttribute('normal', new THREE.BufferAttribute(A('nor'), 3, true)); g.setAttribute('color', new THREE.BufferAttribute(linear(A('col')), 3)); g.setIndex(new THREE.BufferAttribute(A('idx'), 1));
       const mesh = new THREE.Mesh(g, mat), H = A('height'), n = m.n; mesh.matrixAutoUpdate = false; this.scene.add(mesh); const at = (x, z) => { const i = Math.min(n - 1, Math.max(0, Math.round((x - m.x0) / 10))), j = Math.min(n - 1, Math.max(0, Math.round((m.z1 - z) / 10))); return H[j * n + i]; }; const raw = A('col'), wet = (x, z) => { const i = Math.min(n - 1, Math.max(0, Math.round((x - m.x0) / 10))), j = Math.min(n - 1, Math.max(0, Math.round((m.z1 - z) / 10))), k = (j * n + i) * 3; return raw[k] === 44 && raw[k + 1] === 138; }; this.atlas.set(name, atlas); this.far.set(name, { mesh, at, wet, x0: m.x0, z1: m.z1 });
     }));
@@ -99,7 +101,7 @@ const breathe = () => new Promise((r) => setTimeout(r, 0));
 
 async function loadTile(world, name, pause) {
   const get = async (f) => { const r = await fetch(`tiles/${name}/${f}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r; };
-  const [meta, buf, more] = await Promise.all([get('tile.json').then((r) => r.json()), get('tile.bin').then((r) => r.arrayBuffer()), get('detail.json').then((r) => r.json())]);
+  const [meta, buf, more] = await Promise.all([get('tile.json').then((r) => r.json()), get('tile.bin').then(unpack), get('detail.json').then((r) => r.json())]);
   const A = (n) => { const [o, l, t] = meta.parts[n]; return new TYPES[t](buf, o, l); };
   const { x0, z1, cell, n: N, kerb } = meta, H = A('height'), S = A('surface'), y0 = -z1, group = new THREE.Group(), walls = [], dead = [];
   const heightAt = (x, z) => { const u = Math.min(Math.max((x - x0) / cell, 0), N - 1.001), v = Math.min(Math.max((-z - y0) / cell, 0), N - 1.001), i = u | 0, j = v | 0, a = u - i, b = v - j, o = j * N + i, h0 = H[o], h2 = H[o + N + 1]; return a >= b ? h0 + a * (H[o + 1] - h0) + b * (h2 - H[o + 1]) : h0 + b * (H[o + N] - h0) + a * (h2 - H[o + N]); };
